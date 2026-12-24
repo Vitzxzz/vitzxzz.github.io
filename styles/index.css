@@ -26,6 +26,7 @@ body {
     align-items: center;
     background: radial-gradient(circle at 30% 20%, #6a1b9a, #2a0a4a);
     position: relative;
+    overflow: hidden;
 }
 
 #inicio .container{
@@ -54,14 +55,11 @@ body {
     z-index: 1;
 }
 
-#inicio .scroll-dica:hover{
-    transform: translateY(-4px);
-}
-
-.ondas{
+.ondas {
     position: absolute;
-    inset: 0;
-    width: 100%;
+    top: 0;
+    left: -5%;
+    width: 110%;
     height: 100%;
     z-index: 0;
 }
@@ -70,4 +68,22 @@ body {
     0%   { transform: translateY(0); }
     50%  { transform: translateY(10px); }
     100% { transform: translateY(0); }
+}
+
+#inicio .seta{
+    display: inline-block;
+    animation: pular 1.5s ease-in-out infinite;
+}
+
+@keyframes balancar {
+    from { transform: translateX(-10px); }
+    to   { transform: translateX(10px); }
+}
+
+.ondas path {
+    animation: balancar 7s ease-in-out infinite alternate;
+}
+
+.ondas path {
+    stroke-opacity: 0.7;
 }
