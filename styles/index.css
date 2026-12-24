@@ -6,4 +6,34 @@
 
 body {
     background-color: rgba(78, 0, 78, 0.712);
+    color: white;
+    font-family: sans-serif;
+}
+
+.secao{
+    min-height: 100vh;
+}
+
+.container{
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 20px;
+}
+
+#inicio {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: radial-gradient(circle at 30% 20%, #6a1b9a, #2a0a4a);
+}
+
+#inicio .container{
+    display: flex;
+    flex-direction: column;
+    text-align: center;
+}
+
+#inicio h1{
+    font-size: 4rem;
+    letter-spacing: 2px;
 }
