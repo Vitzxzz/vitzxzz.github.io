@@ -25,15 +25,49 @@ body {
     justify-content: center;
     align-items: center;
     background: radial-gradient(circle at 30% 20%, #6a1b9a, #2a0a4a);
+    position: relative;
 }
 
 #inicio .container{
     display: flex;
     flex-direction: column;
     text-align: center;
+    position: relative;
+    z-index: 1;
 }
 
 #inicio h1{
     font-size: 4rem;
     letter-spacing: 2px;
+}
+
+#inicio .scroll-dica {
+    position: absolute;
+    bottom: 2rem;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 0.5rem;
+    color: grey;
+    z-index: 1;
+}
+
+#inicio .scroll-dica:hover{
+    transform: translateY(-4px);
+}
+
+.ondas{
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: 0;
+}
+
+@keyframes pular {
+    0%   { transform: translateY(0); }
+    50%  { transform: translateY(10px); }
+    100% { transform: translateY(0); }
 }
