@@ -23,6 +23,15 @@ body {
     padding: 6rem 0;
 }
 
+#inicio,
+#sobre {
+    padding: 0;
+}
+
+.secao + .secao {
+    margin-top: 8rem;
+}
+
 .container {
     max-width: 1000px;
     margin: 0 auto;
@@ -46,7 +55,7 @@ body {
 }
 
 #inicio h1 {
-    font-size: 4rem;
+    font-size: clamp(2.2rem, 6vw, 4rem);
     letter-spacing: 2px;
 }
 
@@ -152,7 +161,7 @@ body {
 #competencias ul{
     list-style: none;
     display: grid;
-    grid-template-columns: repeat(2, ifr);
+    grid-template-columns: repeat(2, 1fr);
     gap: 1.5rem;
     margin-top: 20px;
 }
@@ -275,4 +284,41 @@ body {
 .card-contato span {
     font-size: 0.9rem;
     color: #e9d5ff;
+}
+
+@media (max-width: 768px) {
+    #inicio p {
+        font-size: 1rem;
+        padding: 0 1rem;
+    }
+
+    .sobre-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .sobre-texto {
+        padding: 3rem 1.5rem 2rem;
+    }
+
+    .sobre-foto {
+        height: 350px;
+        margin: 0 1.5rem;
+    }
+
+    #competencias ul {
+        grid-template-columns: 1fr;
+    }
+
+    .secao {
+        min-height: auto;
+        padding: 4rem 0;
+    }
+
+    #inicio {
+        min-height: 100vh;
+    }
+
+    .secao + .secao {
+        margin-top: 3rem;
+    }
 }
