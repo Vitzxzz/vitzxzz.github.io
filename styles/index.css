@@ -12,9 +12,10 @@
 }
 
 body {
-    background-color: var(--roxo-escuro);
     color: white;
     font-family: sans-serif;
+    background: var(--fundo-degrade);
+    background-attachment: fixed;
 }
 
 .secao {
@@ -31,7 +32,6 @@ body {
     display: flex;
     justify-content: center;
     align-items: center;
-    background: var(--fundo-degrade);
     position: relative;
     overflow: hidden;
 }
@@ -96,7 +96,6 @@ body {
     display: grid;
     grid-template-columns: 3fr 2fr;
     min-height: 100vh;
-    background: var(--fundo-degrade);
 }
 
 .sobre-texto {
