@@ -230,3 +230,11 @@ body {
 .card-projeto{
     transition: transform 0.2s;
 }
+
+.card-contatos{
+    background: rgba(255, 255, 255, 0.15);
+}
+
+.lista-contatos{
+    list-style: none;
+}
