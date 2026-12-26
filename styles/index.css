@@ -168,6 +168,14 @@ body {
     text-align: center;
 }
 
+.bloco-extra li:hover{
+    transform: translateY(-5px);
+}
+
+.bloco-extra li{
+    transition: transform 0.2s;
+}
+
 #competencias .bloco-tecnico h2{
     margin-bottom: 20px;
 }
