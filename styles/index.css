@@ -20,6 +20,7 @@ body {
 
 .secao {
     min-height: 100vh;
+    padding: 6rem 0;
 }
 
 .container {
@@ -231,10 +232,47 @@ body {
     transition: transform 0.2s;
 }
 
-.card-contatos{
-    background: rgba(255, 255, 255, 0.15);
+#contato {
+    display: flex;
+    align-items: center;
 }
 
-.lista-contatos{
-    list-style: none;
+#contato .container {
+    text-align: center;
+    width: 100%;
+}
+
+.contato-subtitulo {
+    margin: 1rem 0 2.5rem;
+    color: #e9d5ff;
+    font-size: 1.1rem;
+}
+
+.contatos-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1.5rem;
+}
+
+.card-contato {
+    background: rgba(255, 255, 255, 0.08);
+    border: 1px solid black;
+    border-radius: 12px;
+    padding: 1.5rem;
+    text-decoration: none;
+    color: white;
+    box-shadow: rgba(0, 0, 0, 0.19) 0px 10px 20px, rgba(0, 0, 0, 0.23) 0px 6px 6px;
+    display: flex;
+    flex-direction: column;
+    gap: 0.5rem;
+    transition: transform 0.2s, background 0.2s;
+}
+
+.card-contato:hover {
+    transform: translateY(-5px);
+}
+
+.card-contato span {
+    font-size: 0.9rem;
+    color: #e9d5ff;
 }
